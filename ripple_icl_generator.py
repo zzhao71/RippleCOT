@@ -14,7 +14,7 @@ def call_gpt(messages, model_name="gpt-4o"):
     while True:
         try:
             response = client.chat.completions.create(
-                model="gpt-4o",
+                model=model_name,
                 messages=messages,
                 temperature=1,
                 max_tokens=256,
